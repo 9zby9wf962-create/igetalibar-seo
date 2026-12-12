@@ -1,0 +1,12 @@
+{
+  "name": "igetalibar-storefront",
+  "version": "1.0.0",
+  "description": "Full-stack IGETALIBAR e-commerce storefront with Express REST API",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "dependencies": {
+    "express": "^4.21.0"
+  }
+}
