@@ -1,3 +1,0 @@
-User-agent: *
-Allow: /
-Sitemap: https://igetalibar.site.je/sitemap.xml
