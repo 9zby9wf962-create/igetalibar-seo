@@ -1,0 +1,19 @@
+{
+  "contact": {
+    "email": "andreataylow51@gmail.com",
+    "whatsapp": "+1 (806) 403-5159",
+    "hours": "9:00 AM to 6:00 PM"
+  },
+  "orders": [
+    {
+      "id": "ORD-1001",
+      "customerName": "Demo Customer",
+      "email": "andreataylow51@gmail.com",
+      "total": 105.98,
+      "status": "Dispatched from AU Local Warehouse",
+      "createdAt": "2026-12-08T10:00:00.000Z"
+    }
+  ],
+  "users": [],
+  "inquiries": []
+}
